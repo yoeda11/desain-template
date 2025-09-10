@@ -1,0 +1,59 @@
+/* CSS DISINI */
+
+/* WARNA */
+/* 
+#DC143C
+#F75270
+#F7CAC9
+#FDEBD0 
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #DC143C;
+}
+
+.banner-slider {
+    background-color: #F75270;
+    color: white; /* font color */
+    text-align: center;
+    padding: 50px 0;
+    width: 800px;
+    margin: auto;
+}
+
+.banner-slider .bs {
+    text-shadow: 5px 5px 10px #550112;
+}
+
+.slider-berjalan {
+    background-color: #F7CAC9;
+    color: white; /* font color */
+    text-align: center;
+    padding: 50px 0;
+    width: 800px;
+    margin: auto;
+}
+
+.testimoni {
+    background-color: #FDEBD0;
+    color: black; /* font color */
+    text-align: center;
+    padding: 50px 0;
+}
+
+.artikel {
+    background-color: #F7CAC9;
+    color: white; /* font color */
+    text-align: center;
+    padding: 50px 0;
+}
+
+footer {
+    background-color: #DC143C;
+    color: white; /* font color */
+    text-align: center;
+    padding: 50px 0;
+}
