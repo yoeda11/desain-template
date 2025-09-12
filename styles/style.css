@@ -2,6 +2,13 @@
 
 /* WARNA */
 /* 
+#3396D3
+#FFF0CE
+#EBCB90
+#EEEEEE 
+*/
+
+/* 
 #DC143C
 #F75270
 #F7CAC9
@@ -12,20 +19,45 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #DC143C;
+    background-color: #3396D3;
+}
+
+.atas ul li {
+    display: inline;
+    padding: 20px;
+    /* margin-right: 20px; */
+}
+
+.atas a {
+    text-decoration: none;
+    color: white; /* font color */
+    text-align: center;
+    /* padding: 50px 0; */
+}
+
+.atas a:hover {
+    color: #F7CAC9; /* font color saat hover */    
 }
 
 .banner-slider {
-    background-color: #F75270;
-    color: white; /* font color */
-    text-align: center;
-    padding: 50px 0;
+    background-image: url(../images/header-slider1.png);
+    background-size: cover;
+    background-position: 0 0;
+    /* background-color: #F75270; */
+    /* color: white; font color */
+    /* text-align: center; */
+    /* padding: 50px 0; */
     width: 800px;
+    height: 300px;
     margin: auto;
 }
 
 .banner-slider .bs {
-    text-shadow: 5px 5px 10px #550112;
+    color: #EEEEEE; /* font color */
+    /* text-shadow: 5px 5px 10px #000; */
+    /* text-align: right; */
+    padding: 40px;
+    font-size: 20px;
 }
 
 .slider-berjalan {
