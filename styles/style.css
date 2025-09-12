@@ -9,34 +9,57 @@
 */
 
 /* 
-#DC143C
-#F75270
-#F7CAC9
-#FDEBD0 
+#0D1164
+#640D5F
+#EA2264
+#F78D60 
 */
 
 body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #3396D3;
+    background-color: #fff;
+}
+
+.navbar {
+    background-color: #0D1164;
+    padding: 5px 60px; /* atas-bawah kanan-kiri */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    /* z-index: 9999; */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
 }
 
 .atas ul li {
     display: inline;
-    padding: 20px;
+    /* padding: 20px; */
     /* margin-right: 20px; */
+    margin-left: 20px;
 }
 
 .atas a {
     text-decoration: none;
-    color: white; /* font color */
+    color: white;
+    /* font color */
     text-align: center;
     /* padding: 50px 0; */
 }
 
 .atas a:hover {
-    color: #F7CAC9; /* font color saat hover */    
+    color: #F7CAC9;
+    /* font color saat hover */
 }
 
 .banner-slider {
@@ -53,7 +76,8 @@ body {
 }
 
 .banner-slider .bs {
-    color: #EEEEEE; /* font color */
+    color: #EEEEEE;
+    /* font color */
     /* text-shadow: 5px 5px 10px #000; */
     /* text-align: right; */
     padding: 40px;
@@ -61,8 +85,9 @@ body {
 }
 
 .slider-berjalan {
-    background-color: #F7CAC9;
-    color: white; /* font color */
+    background-color: #640D5F;
+    color: white;
+    /* font color */
     text-align: center;
     padding: 50px 0;
     width: 800px;
@@ -70,22 +95,25 @@ body {
 }
 
 .testimoni {
-    background-color: #FDEBD0;
-    color: black; /* font color */
+    background-color: #EA2264;
+    color: black;
+    /* font color */
     text-align: center;
     padding: 50px 0;
 }
 
 .artikel {
-    background-color: #F7CAC9;
-    color: white; /* font color */
+    background-color: #F78D60;
+    color: white;
+    /* font color */
     text-align: center;
     padding: 50px 0;
 }
 
 footer {
     background-color: #DC143C;
-    color: white; /* font color */
+    color: white;
+    /* font color */
     text-align: center;
     padding: 50px 0;
 }
